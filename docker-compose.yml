@@ -5,7 +5,7 @@ services:
       - "8083:80"
     volumes:
       - ./wordpress:/var/www/html
-      - ./plugin:/var/www/html/wp-content/plugins/perplexity-provider
+      - .:/var/www/html/wp-content/plugins/perplexity-provider
     depends_on:
       db:
         condition: service_healthy
